@@ -1,0 +1,6 @@
+{
+  "name": "Aprender - Իսպաներենի Գոյականների Սեռեր",
+  "description": "Ինտերակտիվ և ժամանակակից հավելված իսպաներենի գոյականների սեռերը, հոդերն ու բացառությունները հայերենով սովորելու համար։",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
